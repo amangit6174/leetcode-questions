@@ -207,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/amangit6174/leetcode-questions/tree/master/0278-first-bad-version) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/amangit6174/leetcode-questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/amangit6174/leetcode-questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/amangit6174/leetcode-questions/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -501,4 +502,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/amangit6174/leetcode-questions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/amangit6174/leetcode-questions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/amangit6174/leetcode-questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
